@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jacob Brown | Engineering Digital Portfolio v1</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Inter font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0a0c10;
+      color: #f8fafc;
+    }
+  </style>
+</head>
+<body class="bg-[#0a0c10] text-slate-100 antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-[#0a0c10]/90 backdrop-blur-md border-b border-[#1e3a5f]">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Brand / Monogram Badge -->
+      <a href="#home" class="flex items-center gap-3 group">
+        <span class="w-10 h-10 rounded-xl bg-blue-600 group-hover:bg-blue-500 text-white font-extrabold text-sm flex items-center justify-center shadow-sm shadow-blue-950 transition-colors">
+          JB
+        </span>
+        <div class="leading-tight">
+          <span class="block font-bold text-slate-100 text-sm sm:text-base">Jacob Brown</span>
+          <span class="block text-xs text-blue-400 font-medium">Engineering Portfolio</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#home" class="hover:text-blue-400 transition-colors">Home</a>
+        <a href="#resume" class="hover:text-blue-400 transition-colors">Resume</a>
+        <a href="#projects" class="hover:text-blue-400 transition-colors">Projects</a>
+        <a href="#case-study" class="hover:text-blue-400 transition-colors">Case Study</a>
+        <a href="#goals" class="hover:text-blue-400 transition-colors">Goals</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" class="md:hidden p-2 rounded-xl text-slate-300 hover:text-white hover:bg-[#111827] border border-[#1e3a5f] transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#0f172a] border-b border-[#1e3a5f] px-4 py-3 space-y-2 text-sm font-medium">
+      <a href="#home" class="block py-2 px-3 rounded-lg text-slate-200 hover:bg-[#111827] hover:text-blue-400">Home</a>
+      <a href="#resume" class="block py-2 px-3 rounded-lg text-slate-200 hover:bg-[#111827] hover:text-blue-400">Resume</a>
+      <a href="#projects" class="block py-2 px-3 rounded-lg text-slate-200 hover:bg-[#111827] hover:text-blue-400">Projects</a>
+      <a href="#case-study" class="block py-2 px-3 rounded-lg text-slate-200 hover:bg-[#111827] hover:text-blue-400">Case Study</a>
+      <a href="#goals" class="block py-2 px-3 rounded-lg text-slate-200 hover:bg-[#111827] hover:text-blue-400">Goals</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME / ABOUT ME -->
+    <section id="home" class="py-16 sm:py-24 border-b border-[#1e3a5f]/70 bg-gradient-to-b from-[#0a0c10] via-[#0f172a]/50 to-[#0a0c10]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Left Content Column -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#111827] border border-[#1e3a5f] text-xs font-semibold text-blue-400 uppercase tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+              Amador Valley High School • Class of 2029 • Pleasanton, California
+            </div>
+
+            <div class="space-y-3">
+              <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white">
+                Jacob Brown
+              </h1>
+              <p class="text-lg sm:text-xl font-semibold text-blue-400">
+                Mechanical Design, Prototyping &amp; Applied Systems
+              </p>
+            </div>
+
+            <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+              Engineering student building functional mechanical systems from concept to tested hardware. Combining coursework in <strong class="text-white">Principles of Engineering (POE)</strong> and <strong class="text-white">Introduction to Engineering Design (IED)</strong> with hands-on <strong class="text-white">Computer-Aided Design (CAD)</strong>, 3D printing, and iterative testing to solve real physical problems.
+            </p>
+
+            <!-- Interests, Activities & Recognition Tags -->
+            <div class="space-y-3 pt-1">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Strengths, Interests &amp; Activities</p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-xl bg-[#111827] border border-[#1e3a5f] text-xs font-medium text-slate-200">Soccer</span>
+                <span class="px-3 py-1.5 rounded-xl bg-[#111827] border border-[#1e3a5f] text-xs font-medium text-slate-200">Gaming</span>
+                <span class="px-3 py-1.5 rounded-xl bg-[#111827] border border-[#1e3a5f] text-xs font-medium text-slate-200">3D Printing</span>
+                <span class="px-3 py-1.5 rounded-xl bg-[#111827] border border-[#1e3a5f] text-xs font-medium text-slate-200">Snowboarding</span>
+                <span class="px-3 py-1.5 rounded-xl bg-[#0f172a] border border-blue-800/70 text-xs font-medium text-blue-300">Young Men's Service League (YMSL)</span>
+                <span class="px-3 py-1.5 rounded-xl bg-[#0f172a] border border-blue-800/70 text-xs font-medium text-blue-300">Astronomy Club</span>
+                <span class="px-3 py-1.5 rounded-xl bg-blue-950/60 border border-blue-700/70 text-xs font-semibold text-blue-200">2025 Community Service Award (50 hrs)</span>
+              </div>
+            </div>
+
+            <!-- Action Buttons (Includes LinkedIn) -->
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#case-study" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm sm:text-base shadow-sm shadow-blue-950 transition-colors">
+                GPU Bracket Case Study
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+              <a href="#projects" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-[#111827] hover:bg-[#131c31] text-slate-100 border border-[#1e3a5f] font-semibold text-sm sm:text-base transition-colors">
+                Browse All Projects
+              </a>
+              <a
+                href="https://www.linkedin.com/in/jacob-brown-343920440/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-[#111827] hover:bg-[#131c31] text-blue-400 hover:text-blue-300 border border-[#1e3a5f] font-semibold text-sm sm:text-base transition-colors"
+              >
+                <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
+                </svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Profile Photo Card -->
+          <div class="lg:col-span-5">
+            <figure class="bg-[#111827] p-3 rounded-2xl border border-[#1e3a5f] shadow-xl shadow-black/40">
+              <div class="overflow-hidden rounded-xl bg-[#0f172a] aspect-[4/5]">
+                <img
+                  src="images/profile.jpg"
+                  alt="Jacob Brown snowboarding in the mountains"
+                  onerror="this.onerror=null; this.src='https://placehold.co/600x750/0f172a/3b82f6?text=Jacob+Brown';"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <figcaption class="pt-3 px-1 text-xs sm:text-sm text-slate-400 text-center">
+                Jacob Brown snowboarding in the mountains.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. RESUME -->
+    <section id="resume" class="py-16 sm:py-24 border-b border-[#1e3a5f]/70 bg-[#0f172a]/30">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <!-- Section Header -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-blue-400">Section 02</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Resume</h2>
+            <p class="text-slate-400 mt-2 max-w-2xl">
+              Readable overview of coursework, technical skills, leadership, and community service.
+            </p>
+          </div>
+          <a
+            href="files/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm shadow-sm transition-colors shrink-0"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            Download Printable PDF
+          </a>
+        </div>
+
+        <!-- Resume Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Left Sidebar Card: Contact & Skills -->
+          <div class="lg:col-span-4 space-y-6">
+            <!-- Contact Info Card (Includes LinkedIn) -->
+            <div class="bg-[#111827] border border-[#1e3a5f] rounded-2xl p-6 space-y-4">
+              <h3 class="text-lg font-bold text-white border-b border-[#1e3a5f] pb-3">Contact</h3>
+              <ul class="space-y-3 text-sm text-slate-300">
+                <li class="flex items-center gap-2">
+                  <svg class="w-4 h-4 text-blue-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  <a href="mailto:jb6608@pleasantonusd.net" class="hover:text-blue-400 underline decoration-blue-900">jb6608@pleasantonusd.net</a>
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg class="w-4 h-4 text-blue-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                  <span>Pleasanton, California</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg class="w-4 h-4 text-blue-400 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
+                  </svg>
+                  <a href="https://www.linkedin.com/in/jacob-brown-343920440/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 underline decoration-blue-900">linkedin.com/in/jacob-brown-343920440</a>
+                </li>
+                <li class="text-xs text-slate-500 pt-1">
+                  No phone number or home address listed for privacy.
+                </li>
+              </ul>
+            </div>
+
+            <!-- Technical Skills Card -->
+            <div class="bg-[#111827] border border-[#1e3a5f] rounded-2xl p-6 space-y-4">
+              <h3 class="text-lg font-bold text-white border-b border-[#1e3a5f] pb-3">Engineering Skills</h3>
+              <ul class="space-y-2.5 text-sm text-slate-300">
+                <li><strong class="text-white">Computer-Aided Design (CAD):</strong> 3D part modeling, assemblies, tolerances</li>
+                <li><strong class="text-white">Fabrication:</strong> VEX metal construction, 3D printing (FDM), hand tools</li>
+                <li><strong class="text-white">Testing &amp; Iteration:</strong> Prototype evaluation, troubleshooting, mechanical tuning</li>
+                <li><strong class="text-white">Data Analysis:</strong> Load testing, gear ratio calculations, measurement logging</li>
+                <li><strong class="text-white">Documentation:</strong> Engineering notebooks, build photos, clear captions</li>
+                <li><strong class="text-white">Teamwork:</strong> Role ownership, task coordination, peer design reviews</li>
+              </ul>
+            </div>
+
+            <!-- Interests Card -->
+            <div class="bg-[#111827] border border-[#1e3a5f] rounded-2xl p-6 space-y-3">
+              <h3 class="text-lg font-bold text-white border-b border-[#1e3a5f] pb-3">Interests</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs font-medium text-slate-200">Soccer</span>
+                <span class="px-3 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs font-medium text-slate-200">Gaming</span>
+                <span class="px-3 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs font-medium text-slate-200">3D Printing</span>
+                <span class="px-3 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs font-medium text-slate-200">Snowboarding</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Main Resume Content -->
+          <div class="lg:col-span-8 space-y-6">
+            <!-- Education -->
+            <div class="bg-[#111827] border border-[#1e3a5f] rounded-2xl p-6 space-y-4">
+              <h3 class="text-lg font-bold text-white border-b border-[#1e3a5f] pb-3">Education</h3>
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                <div>
+                  <h4 class="font-bold text-white text-base">Amador Valley High School</h4>
+                  <p class="text-sm text-blue-400">Pleasanton, California</p>
+                </div>
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-[#0f172a] border border-[#1e3a5f] text-slate-300 w-fit">
+                  Class of 2029
+                </span>
+              </div>
+              <div class="text-sm text-slate-300 space-y-1.5 pt-1">
+                <p><strong class="text-white">Relevant Coursework:</strong></p>
+                <ul class="list-disc list-inside space-y-1 text-slate-300">
+                  <li><strong class="text-white">Principles of Engineering (POE):</strong> Mechanisms, gear trains, motors, forces, structural analysis, and team build challenges.</li>
+                  <li><strong class="text-white">Introduction to Engineering Design (IED):</strong> Design process, sketching, dimensioning, and Computer-Aided Design (CAD) fundamentals.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Hands-On Project Experience -->
+            <div class="bg-[#111827] border border-[#1e3a5f] rounded-2xl p-6 space-y-4">
+              <h3 class="text-lg font-bold text-white border-b border-[#1e3a5f] pb-3">Project Experience</h3>
+              <div class="space-y-4 text-sm text-slate-300">
+                <div>
+                  <h4 class="font-bold text-white">POE Team Projects — VEX Mechanical Systems</h4>
+                  <p class="text-slate-400 text-xs mb-1.5">Principles of Engineering (POE) • 2025–2026</p>
+                  <ul class="list-disc list-inside space-y-1">
+                    <li>Co-built and tested a tracked <strong class="text-white">Hillclimb Machine</strong> engineered for high torque and traction across inclined surfaces.</li>
+                    <li>Assembled and tested a <strong class="text-white">Motorized VEX Winch</strong> capable of lifting weighted loads using spool mechanics and motor torque.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-bold text-white">Independent 3D Printing &amp; Functional Prototyping</h4>
+                  <p class="text-slate-400 text-xs mb-1.5">Personal Maker Projects • Ongoing</p>
+                  <ul class="list-disc list-inside space-y-1">
+                    <li>Printed and installed custom household and PC hardware solutions, including a <strong class="text-white">GPU Anti-Sag Bracket</strong> and an <strong class="text-white">HVAC Vent Flow Director</strong>.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Leadership, Activities & Awards -->
+            <div class="bg-[#111827] border border-[#1e3a5f] rounded-2xl p-6 space-y-4">
+              <h3 class="text-lg font-bold text-white border-b border-[#1e3a5f] pb-3">Activities &amp; Awards</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                <div class="p-4 rounded-xl bg-[#0f172a] border border-[#1e3a5f]">
+                  <h4 class="font-bold text-white">Young Men's Service League (YMSL)</h4>
+                  <p class="text-xs text-slate-400 mt-1">Active member contributing to local community service initiatives and leadership development.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-[#0f172a] border border-[#1e3a5f]">
+                  <h4 class="font-bold text-white">Astronomy Club</h4>
+                  <p class="text-xs text-slate-400 mt-1">Member exploring space science, observation, and aerospace engineering topics.</p>
+                </div>
+                <div class="sm:col-span-2 p-4 rounded-xl bg-blue-950/40 border border-blue-800/70">
+                  <div class="flex items-center justify-between gap-2">
+                    <h4 class="font-bold text-blue-200">2025 Community Service Award</h4>
+                    <span class="text-xs font-semibold text-blue-300 bg-blue-900/60 px-2.5 py-0.5 rounded-full">50 Hours</span>
+                  </div>
+                  <p class="text-xs text-slate-300 mt-1">Recognized for completing 50 hours of dedicated community service during the year.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROJECTS -->
+    <section id="projects" class="py-16 sm:py-24 border-b border-[#1e3a5f]/70 bg-[#0a0c10]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-blue-400">Section 03</p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Projects</h2>
+          <p class="text-slate-400 mt-2 max-w-2xl">
+            Every Principles of Engineering (POE) build from this semester, plus personal 3D printing projects solving everyday problems.
+          </p>
+        </div>
+
+        <!-- POE Project Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- POE Project 2: Hillclimb Machine (Embedded Video) -->
+          <article class="bg-[#111827] border border-[#1e3a5f] rounded-2xl overflow-hidden flex flex-col">
+            <figure class="bg-[#0f172a]">
+              <video
+                src="video_1.mov"
+                controls
+                muted
+                playsinline
+                preload="metadata"
+                class="w-full h-52 object-cover bg-black"
+              >
+                Your browser does not support the video tag.
+              </video>
+              <figcaption class="px-4 py-2 text-xs text-slate-400 border-b border-[#1e3a5f]">
+                Testing and adjusting the tracked gear train on the Hillclimb Machine.
+              </figcaption>
+            </figure>
+            <div class="p-6 flex flex-col flex-grow space-y-4">
+              <div>
+                <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">POE Project 02</span>
+                <h3 class="text-xl font-bold text-white mt-1">Hillclimb Machine</h3>
+              </div>
+              <p class="text-sm text-slate-300 leading-relaxed flex-grow">
+                Built a tracked VEX climbing vehicle designed to generate high torque and reliable traction on steep inclines. Collaborated on the gear train alignment, motor mounting, and chassis adjustments during testing.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-2">
+                <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">Gear Ratios</span>
+                <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">Torque</span>
+                <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">VEX Assembly</span>
+                <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">Teamwork</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- POE Project 3: Motorized VEX Winch (Two Photos) -->
+          <article class="bg-[#111827] border border-[#1e3a5f] rounded-2xl overflow-hidden flex flex-col">
+            <div class="grid grid-cols-2 bg-[#0f172a] border-b border-[#1e3a5f]">
+              <figure class="border-r border-[#1e3a5f]">
+                <img
+                  src="images/winch-lifting.jpg"
+                  alt="Motorized VEX winch lifting weighted wheels"
+                  onerror="this.onerror=null; this.src='https://placehold.co/320x320/0f172a/3b82f6?text=Winch+Lifting';"
+                  class="w-full h-40 object-cover"
+                />
+                <figcaption class="px-2 py-1.5 text-[11px] text-slate-400">
+                  Winch lifting weighted wheels during load testing.
+                </figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="images/winch-build.jpg"
+                  alt="VEX winch parts and chassis assembly on workbench"
+                  onerror="this.onerror=null; this.src='https://placehold.co/320x320/0f172a/3b82f6?text=Winch+Build';"
+                  class="w-full h-40 object-cover"
+                />
+                <figcaption class="px-2 py-1.5 text-[11px] text-slate-400">
+                  Workbench layout and frame assembly process.
+                </figcaption>
+              </figure>
+            </div>
+            <div class="p-6 flex flex-col flex-grow space-y-4">
+              <div>
+                <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">POE Project 03</span>
+                <h3 class="text-xl font-bold text-white mt-1">Motorized VEX Winch</h3>
+              </div>
+              <p class="text-sm text-slate-300 leading-relaxed flex-grow">
+                Designed and assembled a motor-driven winch mechanism to lift weighted objects safely off the workbench edge. Focused on rigid frame mounting, spool alignment, and transferring rotational motor power into vertical lifting force.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-2">
+                <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">Mechanical Advantage</span>
+                <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">VEX Fabrication</span>
+                <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">Load Testing</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Personal 3D Printing & Maker Projects -->
+        <div class="pt-6 space-y-6">
+          <div class="border-t border-[#1e3a5f] pt-8">
+            <h3 class="text-2xl font-bold text-white">Personal 3D Printing &amp; Maker Projects</h3>
+            <p class="text-slate-400 text-sm mt-1">Practical parts printed at home to solve everyday hardware and room setup challenges.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- GPU Anti-Sag Bracket (Two Embedded Time-Lapse Videos) -->
+            <article class="bg-[#111827] border border-blue-600/70 rounded-2xl overflow-hidden flex flex-col shadow-lg shadow-blue-950/30">
+              <div class="grid grid-cols-1 gap-px bg-[#1e3a5f] border-b border-[#1e3a5f]">
+                <figure class="bg-[#0f172a]">
+                  <video
+                    src="video_1.mp4"
+                    controls
+                    muted
+                    playsinline
+                    preload="metadata"
+                    class="w-full h-36 object-cover bg-black"
+                  >
+                    Your browser does not support the video tag.
+                  </video>
+                  <figcaption class="px-3 py-1.5 text-[11px] text-slate-400">
+                    <strong class="text-blue-300">Iteration 1</strong> (video 1795347480): Solid first iteration design of the GPU Anti-Sag Bracket.
+                  </figcaption>
+                </figure>
+                <figure class="bg-[#0f172a]">
+                  <video
+                    src="video_2.mp4"
+                    controls
+                    muted
+                    playsinline
+                    preload="metadata"
+                    class="w-full h-36 object-cover bg-black"
+                  >
+                    Your browser does not support the video tag.
+                  </video>
+                  <figcaption class="px-3 py-1.5 text-[11px] text-slate-400">
+                    <strong class="text-blue-300">Iteration 2</strong>: Redesigned second iteration with ventilation holes added for improved GPU/case airflow.
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="p-6 flex flex-col justify-between flex-grow space-y-4">
+                <div class="space-y-2">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">3D Print • PC Hardware</span>
+                    <a href="#case-study" class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-blue-600/20 text-blue-300 border border-blue-500/40 hover:bg-blue-600/30 transition-colors shrink-0">
+                      Case Study
+                    </a>
+                  </div>
+                  <h4 class="text-lg font-bold text-white">GPU Anti-Sag Bracket</h4>
+                  <p class="text-sm text-slate-300 leading-relaxed">
+                    3D printed a custom support holder across two iterations to relieve downward stress on the graphics card and motherboard slot, evolving from a solid base (Iteration 1) to a ventilated design with airflow holes (Iteration 2) for better cooling.
+                  </p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">3D Printing</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">PC Building</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">Iterative Airflow</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- HVAC Vent Flow Director (Photo + Two Embedded Time-Lapse Videos) -->
+            <article class="bg-[#111827] border border-[#1e3a5f] rounded-2xl overflow-hidden flex flex-col">
+              <div class="grid grid-cols-1 gap-px bg-[#1e3a5f] border-b border-[#1e3a5f]">
+                <figure class="bg-[#0f172a]">
+                  <img
+                    src="images/vent-director.jpg"
+                    alt="3D printed HVAC vent flow director"
+                    onerror="this.onerror=null; this.src='https://placehold.co/640x400/0f172a/3b82f6?text=HVAC+Vent+Director';"
+                    class="w-full h-36 object-cover"
+                  />
+                  <figcaption class="px-3 py-1.5 text-[11px] text-slate-400">
+                    Custom 3D printed HVAC vent flow director installed over the room vent.
+                  </figcaption>
+                </figure>
+                <figure class="bg-[#0f172a]">
+                  <video
+                    src="vent-timelapse-1.mp4"
+                    controls
+                    muted
+                    playsinline
+                    preload="metadata"
+                    class="w-full h-32 object-cover bg-black"
+                  >
+                    Your browser does not support the video tag.
+                  </video>
+                  <figcaption class="px-3 py-1.5 text-[11px] text-slate-400">
+                    HVAC Vent Flow Director — 3D print time-lapse 1.
+                  </figcaption>
+                </figure>
+                <figure class="bg-[#0f172a]">
+                  <video
+                    src="vent-timelapse-2.mp4"
+                    controls
+                    muted
+                    playsinline
+                    preload="metadata"
+                    class="w-full h-32 object-cover bg-black"
+                  >
+                    Your browser does not support the video tag.
+                  </video>
+                  <figcaption class="px-3 py-1.5 text-[11px] text-slate-400">
+                    HVAC Vent Flow Director — 3D print time-lapse 2.
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="p-6 flex flex-col justify-between flex-grow space-y-4">
+                <div class="space-y-2">
+                  <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">3D Print • Home Improvement</span>
+                  <h4 class="text-lg font-bold text-white">HVAC Vent Flow Director</h4>
+                  <p class="text-sm text-slate-300 leading-relaxed">
+                    Printed an angled vent attachment that redirects air horizontally across the room instead of straight up toward the ceiling, improving comfort and airflow efficiency.
+                  </p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">3D Printing</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">Airflow</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">Rapid Prototyping</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- PCI Slot GPU Cooling Fan Holder -->
+            <article class="bg-[#111827] border border-[#1e3a5f] rounded-2xl overflow-hidden flex flex-col">
+              <figure class="bg-[#0f172a]">
+                <!-- Rename to fan-holder.mp4 if needed to avoid colliding with video_1.mp4 -->
+                <video
+                  src="fan-holder.mp4"
+                  controls
+                  muted
+                  playsinline
+                  preload="metadata"
+                  class="w-full h-48 object-cover bg-black"
+                >
+                  Your browser does not support the video tag.
+                </video>
+                <figcaption class="px-4 py-2 text-xs text-slate-400 border-b border-[#1e3a5f]">
+                  Time-lapse: 3D printing the black PCI slot GPU cooling fan holder with angled mounting tabs and supports.
+                </figcaption>
+              </figure>
+              <div class="p-6 flex flex-col justify-between flex-grow space-y-4">
+                <div class="space-y-2">
+                  <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">3D Print • PC Cooling</span>
+                  <h4 class="text-lg font-bold text-white">PCI Slot GPU Cooling Fan Holder</h4>
+                  <p class="text-sm text-slate-300 leading-relaxed">
+                    Designed and 3D printed a custom bracket that mounts into an open PCI expansion slot to hold a cooling fan angled directly upward toward the graphics card. The mount improves localized intake airflow beneath the GPU to help lower operating temperatures under gaming loads without modifying the case.
+                  </p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">3D Printing</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">CAD Design</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">PC Cooling</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-[#0f172a] border border-[#1e3a5f] text-xs text-slate-300">Prototyping</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED CASE STUDY -->
+    <section id="case-study" class="py-16 sm:py-24 border-b border-[#1e3a5f]/70 bg-[#0f172a]/30">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-blue-400">Featured Case Study</p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Custom 3D-Printed GPU Anti-Sag Bracket — Deep Dive</h2>
+          <p class="text-slate-400 mt-2 max-w-2xl">
+            Solving real structural droop inside a personal PC build through precision measurement, mechanical reasoning, Computer-Aided Design (CAD), and 3D printing.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- 1. Challenge & My Role -->
+          <div class="lg:col-span-6 bg-[#111827] border border-[#1e3a5f] rounded-2xl p-6 space-y-3">
+            <h3 class="text-xl font-bold text-white">1. Challenge &amp; My Role</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              <strong class="text-white">Problem &amp; Constraints:</strong> Heavy modern graphics cards act like a cantilever beam anchored only at the rear I/O shield and motherboard PCIe slot, causing visible GPU droop and long-term stress on the slot solder joints. The support had to fit inside tight interior case clearance without blocking GPU intake fans or nearby power cables. After building <strong class="text-white">Iteration 1</strong> as a solid block, I noticed a secondary constraint: a solid wall could restrict airflow near the GPU. That led to <strong class="text-white">Iteration 2</strong>, adding ventilation holes to improve GPU and case airflow while maintaining vertical support.
+            </p>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              <strong class="text-white">What I Owned:</strong> Full solo ownership across both iterations—measuring the exact vertical gap from the PC floor/shroud to the GPU corner, modeling both the solid and ventilated versions in CAD, slicing and 3D printing each prototype, and test-fitting the final bracket inside the case.
+            </p>
+          </div>
+
+          <!-- 2. Engineering Concepts -->
+          <div class="lg:col-span-6 bg-[#111827] border border-[#1e3a5f] rounded-2xl p-6 space-y-3">
+            <h3 class="text-xl font-bold text-white">2. Engineering Concepts</h3>
+            <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside">
+              <li><strong class="text-white">Cantilever Beam Bending &amp; Torque:</strong> The GPU's weight creates a bending moment (<span class="text-blue-300 font-medium">M = Force &times; distance</span>) around the rear mount and PCIe slot.</li>
+              <li><strong class="text-white">Vertical Support Reaction Force:</strong> Placing a rigid post under the far corner introduces an upward reaction force that counteracts the moment and eliminates sag.</li>
+              <li><strong class="text-white">Compressive Load Distribution:</strong> A wide base spreads the downward load evenly across the case bottom/PSU shroud so the bracket sits stable without tipping.</li>
+              <li><strong class="text-white">Material Selection for Heat:</strong> Choosing a filament and infill density strong enough to resist creeping under warm exhaust air near PC components.</li>
+            </ul>
+          </div>
+
+          <!-- 3. Evidence & Results -->
+          <div class="lg:col-span-12 bg-[#111827] border border-[#1e3a5f] rounded-2xl p-6 space-y-6">
+            <div class="space-y-1">
+              <h3 class="text-xl font-bold text-white">3. Evidence &amp; Results</h3>
+              <p class="text-sm text-slate-400">
+                Add your actual photos and fill in the bracketed numbers below with your real measurements and slicer settings.
+              </p>
+            </div>
+
+            <!-- 3-Image Evidence Strip -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <figure class="bg-[#0f172a] rounded-xl overflow-hidden border border-[#1e3a5f]">
+                <img
+                  src="images/gpu-bracket-cad.jpg"
+                  alt="CAD and Creality slicer preview of the 3D-printed GPU anti-sag bracket with curved cradle and triangular truss cutouts"
+                  onerror="this.onerror=null; this.src='https://placehold.co/640x400/0f172a/3b82f6?text=CAD+%2F+Slicer+Preview';"
+                  class="w-full h-44 object-cover"
+                />
+                <figcaption class="px-3 py-2 text-xs text-slate-400">
+                  CAD / Slicer Preview (Creality Print): Curved GPU cradle with triangular truss cutouts and generated support structures prepared for 3D printing.
+                </figcaption>
+              </figure>
+              <figure class="bg-[#0f172a] rounded-xl overflow-hidden border border-[#1e3a5f]">
+                <img
+                  src="images/gpu-bracket-prototype.jpg"
+                  alt="Iteration 2 3D-printed black GPU anti-sag bracket prototype showing the curved top cradle and triangular truss cutouts for airflow."
+                  onerror="this.onerror=null; this.src='https://placehold.co/640x400/0f172a/3b82f6?text=Iteration+2+Prototype';"
+                  class="w-full h-44 object-cover"
+                />
+                <figcaption class="px-3 py-2 text-xs text-slate-400">
+                  Iteration 2 prototype: 3D-printed in black filament with a curved top cradle and triangular truss cutouts that reduce material weight and open up airflow pathways.
+                </figcaption>
+              </figure>
+              <figure class="bg-[#0f172a] rounded-xl overflow-hidden border border-[#1e3a5f]">
+                <img
+                  src="images/gpu-bracket.jpg"
+                  alt="Installed GPU anti-sag bracket inside the PC case"
+                  onerror="this.onerror=null; this.src='https://placehold.co/640x400/0f172a/3b82f6?text=Installed+in+PC';"
+                  class="w-full h-44 object-cover"
+                />
+                <figcaption class="px-3 py-2 text-xs text-slate-400">
+                  Final bracket installed under the GPU corner inside the PC case.
+                </figcaption>
+              </figure>
+            </div>
+
+            <!-- Results & Specifications Table -->
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-sm border-collapse">
+                <thead>
+                  <tr class="border-b border-[#1e3a5f] text-xs uppercase tracking-wider text-blue-400">
+                    <th class="py-3 pr-4">Metric / Feature</th>
+                    <th class="py-3 pr-4">Iteration 1 (video 1795347480)</th>
+                    <th class="py-3 pr-4">Iteration 2 (Ventilated)</th>
+                    <th class="py-3">Notes</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#1e3a5f]/50 text-slate-300">
+                  <tr>
+                    <td class="py-3 pr-4 font-semibold text-white">Airflow Design</td>
+                    <td class="py-3 pr-4">Solid walls (no holes)</td>
+                    <td class="py-3 pr-4 text-blue-300 font-medium">Ventilation holes added</td>
+                    <td class="py-3">Allows air to pass through for improved GPU &amp; case cooling</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 pr-4 font-semibold text-white">GPU Height / Sag Reduction</td>
+                    <td class="py-3 pr-4">[e.g., 4.0 mm lifted]</td>
+                    <td class="py-3 pr-4">[e.g., 0.0 mm sag]</td>
+                    <td class="py-3">Measured from case floor to far GPU corner before &amp; after</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 pr-4 font-semibold text-white">Filament Type</td>
+                    <td class="py-3 pr-4">[e.g., PETG / PLA+]</td>
+                    <td class="py-3 pr-4">[e.g., PETG / PLA+]</td>
+                    <td class="py-3">Selected for stiffness and warm-case temperature resistance</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 pr-4 font-semibold text-white">Infill % &amp; Print Time</td>
+                    <td class="py-3 pr-4">[e.g., 25% gyroid • 1h 15m]</td>
+                    <td class="py-3 pr-4">[e.g., 25% gyroid • 1h 20m]</td>
+                    <td class="py-3">Ventilation cutouts slightly reduce material mass while keeping strength</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 pr-4 font-semibold text-white">Estimated Load Capacity</td>
+                    <td class="py-3 pr-4">[e.g., &gt;2.5 kg vertical]</td>
+                    <td class="py-3 pr-4">[e.g., &gt;2.5 kg vertical]</td>
+                    <td class="py-3">Easily supports the corner mass of the graphics card</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 4. Skills Used -->
+          <div class="lg:col-span-5 bg-[#111827] border border-[#1e3a5f] rounded-2xl p-6 space-y-3">
+            <h3 class="text-xl font-bold text-white">4. Skills Used</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-[#0f172a] border border-[#1e3a5f] text-xs font-medium text-slate-200">Computer-Aided Design (CAD)</span>
+              <span class="px-3 py-1.5 rounded-xl bg-[#0f172a] border border-[#1e3a5f] text-xs font-medium text-slate-200">Precision Measurement (Caliper/Ruler)</span>
+              <span class="px-3 py-1.5 rounded-xl bg-[#0f172a] border border-[#1e3a5f] text-xs font-medium text-slate-200">3D Printing &amp; Slicing</span>
+              <span class="px-3 py-1.5 rounded-xl bg-[#0f172a] border border-[#1e3a5f] text-xs font-medium text-slate-200">Structural Load Reasoning</span>
+              <span class="px-3 py-1.5 rounded-xl bg-[#0f172a] border border-[#1e3a5f] text-xs font-medium text-slate-200">Iterative Prototyping</span>
+            </div>
+          </div>
+
+          <!-- 5. Impact & Next Time -->
+          <div class="lg:col-span-7 bg-[#111827] border border-[#1e3a5f] rounded-2xl p-6 space-y-3">
+            <h3 class="text-xl font-bold text-white">5. Impact &amp; Next Time</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Designing and printing a part across two iterations showed me how engineering decisions balance strength and real-world system performance. Moving from the solid <strong class="text-white">Iteration 1</strong> (video 1795347480) to the ventilated <strong class="text-white">Iteration 2</strong> solved the sag problem while improving airflow around the graphics card and using less material. For version 3, I would add an <strong class="text-white">adjustable screw-thread top</strong> so the height can be fine-tuned for different PC cases or future GPU upgrades, plus a <strong class="text-white">TPU rubber dampening pad</strong> to prevent vibration and protect the GPU shroud finish.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. GOALS -->
+    <section id="goals" class="py-16 sm:py-24 bg-[#0a0c10]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-blue-400">Section 04</p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Goals</h2>
+          <p class="text-slate-400 mt-2 max-w-2xl">
+            Where I'm heading right now—and one concrete thing I want to add to this portfolio before May.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Fields & Careers -->
+          <div class="bg-[#111827] border border-[#1e3a5f] rounded-2xl p-6 space-y-3">
+            <h3 class="text-lg font-bold text-white">Engineering Fields</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              I'm currently interested in <strong class="text-white">Mechanical Engineering</strong>, <strong class="text-white">Aerospace Engineering</strong> (connected to my interest in Astronomy Club), and <strong class="text-white">Product Design</strong>—combining physical prototyping with Computer-Aided Design (CAD) and 3D printing.
+            </p>
+          </div>
+
+          <!-- College / Training Paths -->
+          <div class="bg-[#111827] border border-[#1e3a5f] rounded-2xl p-6 space-y-3">
+            <h3 class="text-lg font-bold text-white">College &amp; Training Paths</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              As a Class of 2029 student at Amador Valley High School, I'm exploring 4-year engineering programs with strong hands-on maker labs, robotics teams, and internship opportunities, while continuing to build real skills through high school engineering courses.
+            </p>
+          </div>
+
+          <!-- One Specific Goal by May -->
+          <div class="bg-blue-950/35 border border-blue-700/70 rounded-2xl p-6 space-y-3">
+            <span class="text-xs font-semibold uppercase tracking-wider text-blue-300">Goal for May</span>
+            <h3 class="text-lg font-bold text-white">What I Will Add Next</h3>
+            <p class="text-sm text-slate-200 leading-relaxed">
+              By May, I want to start designing and <strong class="text-white">3D printing large-scale automotive parts for my car</strong>—such as a custom <strong class="text-white">widebody kit</strong> or <strong class="text-white">rear wing</strong>—to test fitment, geometry, and aerodynamics before fabricating the final versions in sturdier materials like fiberglass, carbon fiber, or sheet metal.
+            </p>
+            <ul class="text-xs text-slate-300 space-y-1.5 list-disc list-inside pt-1">
+              <li><strong class="text-white">Scan &amp; Measure:</strong> 3D scan or precisely measure body panels and mounting points.</li>
+              <li><strong class="text-white">Split CAD Models:</strong> Break large parts into printable sections with interlocking joints.</li>
+              <li><strong class="text-white">Test-Fit Prototypes:</strong> Assemble and test-fit the printed pieces directly on the car.</li>
+              <li><strong class="text-white">Final Fabrication Plan:</strong> Document tolerances and plan final composite or metal fabrication.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Includes LinkedIn) -->
+  <footer class="bg-[#0a0c10] border-t border-[#1e3a5f] py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <p>&copy; <span id="year"></span> Jacob Brown — Amador Valley High School, Class of 2029 • Pleasanton, California.</p>
+      <p>
+        Built for Principles of Engineering (POE) • School-appropriate contact:
+        <a href="mailto:jb6608@pleasantonusd.net" class="text-blue-400 hover:underline">jb6608@pleasantonusd.net</a>
+        •
+        <a href="https://www.linkedin.com/in/jacob-brown-343920440/" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:underline">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts (Mobile Menu & Current Year) -->
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Toggle mobile navigation drawer
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when a link is clicked
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  </script>
+</body>
+</html>
